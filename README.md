@@ -9,6 +9,12 @@ Bitcoin wallet software, post-quantum exposure of crypto funds, reproducible met
 - **Private disclosure.** Maintainers see findings first. Default window: 90 days.
 - **Signed.** Reports carry detached Ed25519 + ML-DSA-65 signatures.
 
+### Repositories
+| Repository | What |
+|---|---|
+| [open-core](https://github.com/7TYPX/open-core) | Reports R-001 and R-002 on Electrum, the code and data to reproduce them, and `7typx-verify`, which checks our Ed25519 + ML-DSA-65 signatures. MIT for the code, CC BY 4.0 for the documents. |
+| [ecdlp-l12-verification](https://github.com/7TYPX/ecdlp-l12-verification) | Runnable independent checks of the claims in the L[1/2] elliptic curve discrete logarithm preprint (hexagon:2612.02490v1). Standard-library Python, no dependencies. |
+
 ### Credits
 | Date | Project | What |
 |---|---|---|
